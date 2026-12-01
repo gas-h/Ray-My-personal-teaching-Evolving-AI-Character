@@ -1,0 +1,25 @@
+# Private conversations / local notes
+private/
+private-notes/
+chat-exports/
+chat_exports/
+conversation-exports/
+conversations/
+*.chatlog
+*.log
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.tmp
