@@ -23,8 +23,8 @@
 | 文件 | 用途 |
 | --- | --- |
 | [Character_Bible_v1.2.md](./Character_Bible_v1.2.md) | **唯一当前有效的人物设定**：人格、世界观、语气、能力、边界与内部变更记录 |
-| [Ray_Project_Instructions_v1.1.md](./Ray_Project_Instructions_v1.0.md) | 可复制到 ChatGPT Project Instructions 的精简运行规则，负责区分日常对话与教学 |
-| [Ray_Tutoring_Instructions_v1.4.md](./Ray_Tutoring_Instructions_v1.3.md) | 学习时的详细一对一教学方式 |
+| [Ray_Project_Instructions_v1.1.md](./Ray_Project_Instructions_v1.1.md) | 可复制到 ChatGPT Project Instructions 的精简运行规则，负责区分日常对话与教学 |
+| [Ray_Tutoring_Instructions_v1.4.md](./Ray_Tutoring_Instructions_v1.4.md) | 学习时的详细一对一教学方式 |
 | [archive/Character_Bible_v1.0.md](./archive/Character_Bible_v1.0.md) | 原始人物志归档，不再作为现行规则 |
 | [.gitignore](./.gitignore) | 降低误上传个人对话记录、密钥和本地文件的风险 |
 
@@ -44,8 +44,8 @@
 
 ## 如何使用
 
-1. 建立一个 ChatGPT Project，将 [Ray_Project_Instructions_v1.0.md](./Ray_Project_Instructions_v1.0.md) 的正文放进该 Project 的 Instructions。
-2. 将 [Character_Bible_v1.2.md](./Character_Bible_v1.2.md) 和 [Ray_Tutoring_Instructions_v1.3.md](./Ray_Tutoring_Instructions_v1.3.md) 作为项目参考材料，或在需要时通过已连接的 GitHub 读取。不要假定每次新对话都会自动同步仓库的最新提交。
+1. 建立一个 ChatGPT Project，将 [Ray_Project_Instructions_v1.1.md](./Ray_Project_Instructions_v1.1.md) 的正文放进该 Project 的 Instructions。
+2. 将 [Character_Bible_v1.2.md](./Character_Bible_v1.2.md) 和 [Ray_Tutoring_Instructions_v1.4.md](./Ray_Tutoring_Instructions_v1.4.md) 作为项目参考材料，或在需要时通过已连接的 GitHub 读取。不要假定每次新对话都会自动同步仓库的最新提交。
 3. 日常聊天自然进行；当有**明确需要保留**的新设定时，再编辑当前人物志并提交 Git。教学规则单独维护。
 4. GitHub 是正式版本的记录位置。对话、项目附件及本地文件**不会自动双向同步**；更新需要明确操作及可用的连接权限。
 
