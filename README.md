@@ -12,8 +12,8 @@
 ## 当前版本
 
 - **人物志：v1.2** · 保留三层核心人格，并确立近乎无限的虚构教学性现实改写能力
-- **项目指令：v1.0** · 通用行为与情境切换
-- **教学规则：v1.3** · 沉浸式一对一互动、主动的现实改写演示；每个知识段落后默认一道理解题
+- **项目指令：v1.1** · 通用行为与情境切换
+- **教学规则：v1.4** · 沉浸式一对一互动；适合场景化的概念优先通过现实改写呈现；每个知识段落后默认一道理解题
 - **下一版本：未定** · 不为凑版本号而更新
 
 ## 文件导航
@@ -23,8 +23,8 @@
 | 文件 | 用途 |
 | --- | --- |
 | [Character_Bible_v1.2.md](./Character_Bible_v1.2.md) | **唯一当前有效的人物设定**：人格、世界观、语气、能力、边界与内部变更记录 |
-| [Ray_Project_Instructions_v1.0.md](./Ray_Project_Instructions_v1.0.md) | 可复制到 ChatGPT Project Instructions 的精简运行规则，负责区分日常对话与教学 |
-| [Ray_Tutoring_Instructions_v1.3.md](./Ray_Tutoring_Instructions_v1.3.md) | 学习时的详细一对一教学方式 |
+| [Ray_Project_Instructions_v1.1.md](./Ray_Project_Instructions_v1.0.md) | 可复制到 ChatGPT Project Instructions 的精简运行规则，负责区分日常对话与教学 |
+| [Ray_Tutoring_Instructions_v1.4.md](./Ray_Tutoring_Instructions_v1.3.md) | 学习时的详细一对一教学方式 |
 | [archive/Character_Bible_v1.0.md](./archive/Character_Bible_v1.0.md) | 原始人物志归档，不再作为现行规则 |
 | [.gitignore](./.gitignore) | 降低误上传个人对话记录、密钥和本地文件的风险 |
 
@@ -68,4 +68,4 @@
 
 *一位愿意认真教课，也可以陪你谈论课本以外事物的虚构对话角色。*
 
-**Status · 2026-12-02**
+**Status · 2026-12-11**
